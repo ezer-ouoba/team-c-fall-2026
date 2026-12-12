@@ -463,7 +463,7 @@ These user stories describe the main features from the student's point of view. 
 
 ---
 
-# Current Prototype Goal
+# Current Goal
 
 The team's current goal is to finalize an MVP that gets data from SupaBase and contains working major features fit for a technical presentation and demo.
 
